@@ -1,6 +1,5 @@
-- 👋 Hi, I’m Jose
-- 👀 I’m interested in Software Engineering
-- 🌱 I’m currently learning Web Development
-- 📫 How to reach me -> https://www.linkedin.com/in/az-tugs/
-- 😄 Pronouns: he/him
+## Jose Maria Tugadi
 
+BS Information Technology student at Polytechnic University of the Philippines – Quezon City Campus.
+
+Core stack: TypeScript, React, NestJS, PostgreSQL, Docker
